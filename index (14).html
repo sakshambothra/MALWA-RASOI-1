@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Malwa Rasoi | Pure Veg Dal Bafla & Indori Thali, Vijay Nagar Indore</title>
+<meta name="description" content="Pure vegetarian Malwa kitchen in Vijay Nagar, Indore. Dal bafla, garadu, bhutte ka kees, poha jalebi and Sarafa chaat. Reserve a table online.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🍛</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Yatra+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#top"><span>🍛</span><span>Malwa Rasoi<small>Pure veg, Indore</small></span></a>
+  <nav id="nav"><a href="#special">Aaj ka Khaas</a><a href="#menu">Menu</a><a href="#signature">Signature</a><a href="#visit">Visit</a><a class="btn fill" href="#reserve" style="margin:0;padding:.5rem 1.2rem;color:var(--night)">Reserve a table</a></nav>
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <span class="badge"><span class="dot" id="dot"></span><span id="openTxt">Checking…</span></span>
+   <div class="dev">मालवा रसोई</div>
+   <h1>Indore ka <span>asli swaad.</span></h1>
+   <p class="lead">Dal bafla roasted over kande, garadu fried in front of you, bhutte ka kees made with fresh corn and a thali that never lets you leave hungry. A pure vegetarian Malwa kitchen in Vijay Nagar since 1989.</p>
+   <a class="btn fill" href="#reserve">Reserve a table</a><a class="btn out" href="#menu">See the menu</a>
+  </div>
+  <div class="mand" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="plate">🍛</div></div>
+ </div>
+</section>
+<div class="marq" aria-hidden="true"><div id="mq">दाल बाफला ✦ भुट्टे का कीस ✦ गराडू ✦ पोहा जलेबी ✦ साबूदाना खिचड़ी ✦ मावा बाटी ✦ शिकंजी ✦ खोपरा पैटीस ✦ </div></div>
+
+<section id="special">
+ <div class="wrap sp">
+  <div>
+   <h2 class="h2">Aaj ka <span>Khaas</span></h2>
+   <p class="sub">Our chef cooks one star dish for every day of the week. Tap a day to see what is coming.</p>
+   <div class="days" id="days"></div>
+  </div>
+  <div class="big" id="big"></div>
+ </div>
+</section>
+
+<section id="menu">
+ <div class="wrap">
+  <h2 class="h2">The <span>menu</span></h2>
+  <p class="sub">Cooked in ghee and groundnut oil with hand-ground masalas from Indore's Sarafa market.</p>
+  <div class="tabs" id="tabs"></div>
+  <div class="menu" id="menuList"></div>
+  <p class="pure">100% pure vegetarian kitchen. Jain dishes are made without onion, garlic and root vegetables. Prices include GST.</p>
+ </div>
+</section>
+
+<section id="signature">
+ <div class="wrap">
+  <h2 class="h2">Signature <span>plates</span></h2>
+  <p class="sub">The five dishes our regulars order every single time.</p>
+  <div class="sig" id="sig"></div>
+ </div>
+</section>
+
+<section id="reserve">
+ <div class="wrap rs">
+  <div>
+   <h2 class="h2">Reserve your <span>table</span></h2>
+   <p class="lead">Weekend evenings fill up fast. Pick a date and a time, and we will hold your table for 15 minutes past your slot. For groups above 12, call us.</p>
+   <p>📞 <a href="tel:+919893012345"><b>+91 98930 12345</b></a></p>
+  </div>
+  <div id="rbox">
+   <form class="f" id="form" novalidate>
+    <div class="r2c">
+     <label>Your name<input name="n" autocomplete="name" placeholder="e.g. Rahul Joshi"></label>
+     <label>Phone<input name="p" inputmode="tel" placeholder="10 digit mobile"></label>
+    </div>
+    <div class="r2c">
+     <label>Date<input type="date" name="d" id="date"></label>
+     <div class="lb">Guests<div class="step"><button type="button" id="gm" aria-label="Fewer guests">−</button><output id="gn">2</output><button type="button" id="gp" aria-label="More guests">+</button></div></div>
+    </div>
+    <div class="lb">Time<div class="slots" id="slots"></div></div>
+    <div class="r2c">
+     <label>Occasion<select name="o"><option>Family dinner</option><option>Birthday</option><option>Anniversary</option><option>Business lunch</option></select></label>
+     <label>Spice level<select name="s"><option>Mild</option><option selected>Medium</option><option>Teekha (extra spicy)</option></select></label>
+    </div>
+    <label style="display:flex;gap:.6rem;align-items:center;font-weight:500"><input type="checkbox" name="j" style="width:18px;height:18px"> Jain food needed (no onion or garlic)</label>
+    <div class="err" id="err" role="alert"></div>
+    <button class="btn fill" style="margin:0" type="submit">Confirm reservation</button>
+   </form>
+  </div>
+ </div>
+</section>
+
+<section id="reviews">
+ <div class="wrap">
+  <h2 class="h2">What Indore <span>says</span></h2>
+  <div class="rv" style="margin-top:2rem">
+   <div class="rc"><div class="st">★★★★★</div><p>The dal bafla with churma and garlic chutney reminded me of my nani's kitchen. Properly Malwa, no shortcuts.</p><small>Neha Mandloi, Palasia</small></div>
+   <div class="rc"><div class="st">★★★★★</div><p>Brought my colleagues from Bengaluru and they asked for a second round of garadu. Service was quick and warm.</p><small>Aditya Patwardhan, Scheme 78</small></div>
+   <div class="rc"><div class="st">★★★★★</div><p>Rare place that makes a proper Jain thali without compromise. The staff even remembered our order the next visit.</p><small>Kavita Jain, Rajwada</small></div>
+  </div>
+ </div>
+</section>
+
+<section id="visit" style="background:var(--card)">
+ <div class="wrap vis">
+  <div>
+   <h2 class="h2">Find <span>us</span></h2>
+   <p><b>Malwa Rasoi</b><br>56, Vijay Nagar Square, AB Road,<br>Indore, Madhya Pradesh 452010<br><small style="opacity:.7">Opposite C21 Mall, free parking in the basement</small></p>
+   <table><tr><td>Lunch</td><td>11:30 AM to 3:30 PM</td></tr><tr><td>Dinner</td><td>7:00 PM to 11:00 PM</td></tr><tr><td>Sunday</td><td>11:30 AM to 11:00 PM</td></tr></table>
+   <a class="btn fill" href="tel:+919893012345">Call us</a><a class="btn out" id="wa" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <div class="map" aria-label="Location illustration"><span>📍 Vijay Nagar Square</span></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Malwa Rasoi, Indore. FSSAI Lic. 2142 3001 0000 11 (sample)</span><span>Pure veg. Pure Malwa.</span></div></footer>
+<div id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
